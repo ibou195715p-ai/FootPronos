@@ -1,0 +1,238 @@
+/* ========================= */
+/* GÉNÉRAL */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#1b1b1b;
+    color:white;
+
+}
+
+/* ========================= */
+/* CONTENEUR */
+/* ========================= */
+
+.container{
+
+    width:90%;
+    max-width:500px;
+
+    margin:40px auto;
+
+    text-align:center;
+
+}
+
+/* ========================= */
+/* TITRES */
+/* ========================= */
+
+h1{
+
+    color:#00c853;
+
+    margin-bottom:15px;
+
+}
+
+h2{
+
+    margin-bottom:15px;
+
+}
+
+p{
+
+    margin:10px 0;
+
+}
+
+/* ========================= */
+/* BOUTONS */
+/* ========================= */
+
+button{
+
+    background:#00c853;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:12px 20px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    background:#00a844;
+
+}
+
+/* ========================= */
+/* INPUTS */
+/* ========================= */
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header{
+
+    background:#111;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-bottom:3px solid #00c853;
+
+}
+
+header button{
+
+    float:left;
+
+}
+
+/* ========================= */
+/* MAIN */
+/* ========================= */
+
+main{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:25px auto;
+
+}
+
+/* ========================= */
+/* CARTES */
+/* ========================= */
+
+.match{
+
+    background:#2b2b2b;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.4);
+
+}
+
+.match h2{
+
+    color:#00c853;
+
+}
+
+.match h3{
+
+    margin:10px 0;
+
+}
+
+/* ========================= */
+/* LIENS */
+/* ========================= */
+
+a{
+
+    color:#00c853;
+
+    text-decoration:none;
+
+}
+
+a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ========================= */
+/* TABLEAUX */
+/* ========================= */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th,td{
+
+    border:1px solid #444;
+
+    padding:10px;
+
+    text-align:center;
+
+}
+
+th{
+
+    background:#00c853;
+
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:700px){
+
+    button{
+
+        width:100%;
+
+    }
+
+    input{
+
+        width:100%;
+
+    }
+
+}

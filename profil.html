@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mon Profil - FootPronos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <button onclick="window.location.href='accueil.html'">
+        ⬅ Retour
+    </button>
+
+    <h1>👤 Mon Profil</h1>
+
+</header>
+
+<main>
+
+    <div class="match">
+
+        <h2>Informations</h2>
+
+        <p>
+            <strong>Pseudo :</strong>
+            <span id="pseudoProfil"></span>
+        </p>
+
+        <p>
+            <strong>Email :</strong>
+            <span id="emailProfil"></span>
+        </p>
+
+        <p>
+            <strong>Points :</strong>
+            <span id="pointsProfil"></span>
+        </p>
+
+    </div>
+
+    <div class="match">
+
+        <h2>🎨 Apparence</h2>
+
+        <button onclick="modeClair()">
+            ☀️ Mode clair
+        </button>
+
+        <br><br>
+
+        <button onclick="modeSombre()">
+            🌙 Mode sombre
+        </button>
+
+    </div>
+
+    <div class="match">
+
+        <h2>🔒 Compte</h2>
+
+        <button onclick="deconnexion()">
+            🚪 Se déconnecter
+        </button>
+
+    </div>
+
+</main>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

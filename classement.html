@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Classement - FootPronos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <button onclick="window.location.href='matchs.html'">
+        ⬅ Retour
+    </button>
+
+    <h1>🏆 Classement</h1>
+
+</header>
+
+<main>
+
+    <div class="match">
+
+        <h2>🥇 Toi</h2>
+
+        <p id="mesPoints">0 point</p>
+
+    </div>
+
+</main>
+
+<script>
+
+const points = localStorage.getItem("points") || 0;
+
+document.getElementById("mesPoints").innerHTML =
+points + " point(s)";
+
+</script>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
